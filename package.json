@@ -46,6 +46,7 @@
     "test:watch": "pnpm test --onlyChanged --watch",
     "test:web": "TEST_ENV=web pnpm test",
     "test:type": "tsc -p src/__typetest__/tsconfig.json",
+    "test:vitest": "vitest run",
     "e2e": "playwright test",
     "e2e:watch": "playwright test --ui",
     "api-extractor": "api-extractor run --local",
@@ -109,6 +110,7 @@
     "tsx": "^4.22.4",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.61.1",
+    "vitest": "5.1.2",
     "whatwg-fetch": "^3.6.20",
     "zod": "^3.25.76"
   },

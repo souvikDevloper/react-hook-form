@@ -1,3 +1,25 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
+const fs = require('node:fs');
+const path = require('node:path');
+
+// Load the list of migrated test files
+const migratedJsonPath = path.resolve(__dirname, '../vitest/migrated.json');
+const migratedJson = fs.existsSync(migratedJsonPath)
+  ? JSON.parse(fs.readFileSync(migratedJsonPath, 'utf-8'))
+  : [];
+
+// Escape regex special characters in a string
+function escapeRegExp(str) {
+  return str.replace(/[.*+?^${}()|[\]\\\\]/g, '\\$&');
+}
+
+// Build testPathIgnorePatterns for migrated files
+const migratedIgnorePatterns = migratedJson.map((file) => {
+  // Escape special characters and match the whole path
+  const escaped = escapeRegExp(file);
+  return `^/${escaped}$`;
+});
+
 const jestDefaultConfig = {
   clearMocks: true,
   resetMocks: true,
@@ -15,6 +37,7 @@ const web = {
     color: 'cyan',
   },
   testMatch: ['**/__tests__/**/*.(spec|test).ts?(x)'],
+  testPathIgnorePatterns: migratedIgnorePatterns,
   transform: {
     '^.+\\.tsx?$': '@swc/jest',
   },
@@ -32,6 +55,7 @@ const server = {
     color: 'blue',
   },
   testMatch: ['**/+([a-zA-Z]).server.(spec|test).ts?(x)'],
+  testPathIgnorePatterns: migratedIgnorePatterns,
   transform: {
     '^.+\\.tsx?$': '@swc/jest',
   },
