@@ -29,7 +29,9 @@ const i = vi.hoisted(() => {
   };
 });
 
-vi.mock('../../logic/generateId', () => ({ default: () => String(i.increment()) }));
+vi.mock('../../logic/generateId', () => ({
+  default: () => String(i.increment()),
+}));
 
 describe('swap', () => {
   beforeEach(() => {
