@@ -7,19 +7,35 @@ import {
   screen,
   waitFor,
 } from '@testing-library/react';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { VALIDATION_MODE } from '../../constants';
 import { useFieldArray } from '../../useFieldArray';
 import { useForm } from '../../useForm';
 import noop from '../../utils/noop';
 
-let i = 0;
+const i = vi.hoisted(() => {
+  let counter = 0;
+  return {
+    get value() {
+      return counter;
+    },
+    set value(v: number) {
+      counter = v;
+    },
+    increment() {
+      return counter++;
+    },
+  };
+});
 
-jest.mock('../../logic/generateId', () => () => String(i++));
+vi.mock('../../logic/generateId', () => ({
+  default: () => String(i.increment()),
+}));
 
 describe('swap', () => {
   beforeEach(() => {
-    i = 0;
+    i.value = 0;
   });
 
   it('swap into pointed position', () => {
@@ -304,7 +320,7 @@ describe('swap', () => {
 
   describe('with resolver', () => {
     it('invoke resolver when formState.isValid true', async () => {
-      const resolver = jest.fn().mockReturnValue({});
+      const resolver = vi.fn().mockReturnValue({});
 
       const { result } = renderHook(() => {
         const { formState, control } = useForm({
@@ -338,7 +354,7 @@ describe('swap', () => {
     });
 
     it('not invoke resolver when formState.isValid false', () => {
-      const resolver = jest.fn().mockReturnValue({});
+      const resolver = vi.fn().mockReturnValue({});
 
       const { result } = renderHook(() => {
         const { formState, control } = useForm({

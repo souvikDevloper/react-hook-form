@@ -1,1 +1,5 @@
-["src/__tests__/utils/flatten.test.ts", "src/__tests__/utils/isRegex.test.ts"]
+[
+  "src/__tests__/useFieldArray/swap.test.tsx",
+  "src/__tests__/utils/flatten.test.ts",
+  "src/__tests__/utils/isRegex.test.ts"
+]
