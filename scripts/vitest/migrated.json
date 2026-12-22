@@ -1,4 +1,5 @@
 [
+  "src/__tests__/useFieldArray/move.test.tsx",
   "src/__tests__/useFieldArray/replace.test.tsx",
   "src/__tests__/useFieldArray/swap.test.tsx",
   "src/__tests__/utils/flatten.test.ts",
