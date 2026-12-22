@@ -1,5 +1,6 @@
 import React from 'react';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { VALIDATION_MODE } from '../../constants';
 import { useController } from '../../useController';
@@ -17,7 +18,9 @@ interface DefaultValues {
 
 let i = 0;
 
-jest.mock('../../logic/generateId', () => () => String(i++));
+vi.mock('../../logic/generateId', () => ({
+  default: () => String(i++),
+}));
 
 describe('replace', () => {
   beforeEach(() => {
@@ -421,7 +424,7 @@ describe('replace', () => {
 
   describe('with resolver', () => {
     it('not invoke resolver per register during replace, but run after replace completes', async () => {
-      const resolver = jest
+      const resolver = vi
         .fn()
         .mockImplementation((values) => ({ values, errors: {} }));
 
