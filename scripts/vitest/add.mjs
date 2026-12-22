@@ -10,4 +10,11 @@ if (!file) {
 
 const files = new Set(JSON.parse(readFileSync(list, 'utf8')));
 files.add(file);
-writeFileSync(list, `${JSON.stringify([...files].sort((a, b) => a.localeCompare(b)), null, 2)}\n`);
+writeFileSync(
+  list,
+  `${JSON.stringify(
+    [...files].sort((a, b) => a.localeCompare(b)),
+    null,
+    2,
+  )}\n`,
+);
