@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vitest';
+
 import isTraversable from '../../utils/isTraversable';
 
 describe('isTraversable', () => {
