@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vitest';
+
 import type { FieldRefs, InternalFieldName } from '../..';
 import getResolverOptions from '../../logic/getResolverOptions';
 import get from '../../utils/get';
