@@ -2,6 +2,7 @@
   "src/__tests__/logic/generateId.test.ts",
   "src/__tests__/logic/getFieldValueAs.test.ts",
   "src/__tests__/logic/getFocusFieldName.test.ts",
+  "src/__tests__/logic/getRuleValue.test.ts",
   "src/__tests__/logic/getValueAndMessage.test.ts",
   "src/__tests__/logic/unsetEmptyArray.test.ts",
   "src/__tests__/useFieldArray/move.test.tsx",
