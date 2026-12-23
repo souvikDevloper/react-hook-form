@@ -13,6 +13,7 @@
   "src/__tests__/useFieldArray/move.test.tsx",
   "src/__tests__/useFieldArray/replace.test.tsx",
   "src/__tests__/useFieldArray/swap.test.tsx",
+  "src/__tests__/utils/cloneObject.sparse.test.ts",
   "src/__tests__/utils/compact.test.ts",
   "src/__tests__/utils/convertToArrayPayload.test.ts",
   "src/__tests__/utils/fillEmptyArray.test.ts",
