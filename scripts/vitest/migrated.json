@@ -76,5 +76,6 @@
   "src/__tests__/utils/stringToPath.test.ts",
   "src/__tests__/utils/swap.test.ts",
   "src/__tests__/utils/update.test.ts",
-  "src/__tests__/utils/validationModeChecker.test.ts"
+  "src/__tests__/utils/validationModeChecker.test.ts",
+  "src/__tests__/watch.server.test.tsx"
 ]
