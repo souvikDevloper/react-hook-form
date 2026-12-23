@@ -5,6 +5,7 @@
   "src/__tests__/logic/getEventValue.test.ts",
   "src/__tests__/logic/getFieldValueAs.test.ts",
   "src/__tests__/logic/getFocusFieldName.test.ts",
+  "src/__tests__/logic/getRadioValue.test.ts",
   "src/__tests__/logic/getRuleValue.test.ts",
   "src/__tests__/logic/getValidateError.test.ts",
   "src/__tests__/logic/getValueAndMessage.test.ts",
