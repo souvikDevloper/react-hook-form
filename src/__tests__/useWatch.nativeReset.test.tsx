@@ -1,8 +1,9 @@
 import React from 'react';
 import { render, screen } from '@testing-library/react';
+import { describe, expect, it, vi } from 'vitest';
 
 // Simulate React Native, where `window` exists but `document` does not, so isWeb is false
-jest.mock('../utils/isWeb', () => ({ __esModule: true, default: false }));
+vi.mock('../utils/isWeb', () => ({ __esModule: true, default: false }));
 
 import { useForm } from '../useForm';
 import { useWatch } from '../useWatch';
