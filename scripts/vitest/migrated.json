@@ -13,6 +13,7 @@
   "src/__tests__/utils/isCheckBoxInput.test.ts",
   "src/__tests__/utils/isFileInput.test.ts",
   "src/__tests__/utils/isFileList.test.ts",
+  "src/__tests__/utils/isFunction.test.ts",
   "src/__tests__/utils/isHTMLElement.test.ts",
   "src/__tests__/utils/isKey.test.ts",
   "src/__tests__/utils/isMultipleSelect.test.ts",
