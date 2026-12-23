@@ -1,6 +1,7 @@
 [
   "src/__tests__/logic/getFieldValueAs.test.ts",
   "src/__tests__/logic/getFocusFieldName.test.ts",
+  "src/__tests__/logic/getValueAndMessage.test.ts",
   "src/__tests__/useFieldArray/move.test.tsx",
   "src/__tests__/useFieldArray/replace.test.tsx",
   "src/__tests__/useFieldArray/swap.test.tsx",
