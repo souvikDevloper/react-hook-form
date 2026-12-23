@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vitest';
+
 import { createFormControl } from '../../logic/createFormControl';
 import cloneObject from '../../utils/cloneObject';
 
