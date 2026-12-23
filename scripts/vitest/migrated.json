@@ -35,6 +35,7 @@
   "src/__tests__/utils/fillEmptyArray.test.ts",
   "src/__tests__/utils/flatten.test.ts",
   "src/__tests__/utils/formData.test.ts",
+  "src/__tests__/utils/get.test.ts",
   "src/__tests__/utils/has.test.ts",
   "src/__tests__/utils/insert.test.ts",
   "src/__tests__/utils/isBoolean.test.ts",
