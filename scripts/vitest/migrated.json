@@ -3,6 +3,7 @@
   "src/__tests__/controller.reset-blur.test.tsx",
   "src/__tests__/devtools.test.tsx",
   "src/__tests__/disabledRadioFocus.test.tsx",
+  "src/__tests__/formStateSubscribe.server.test.tsx",
   "src/__tests__/isPlainObject.test.ts",
   "src/__tests__/logic/appendErrors.test.ts",
   "src/__tests__/logic/collectDirtyFieldNames.test.ts",
