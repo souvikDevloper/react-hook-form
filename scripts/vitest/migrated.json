@@ -1,6 +1,7 @@
 [
   "src/__tests__/controller.reset-blur.test.tsx",
   "src/__tests__/isPlainObject.test.ts",
+  "src/__tests__/logic/appendErrors.test.ts",
   "src/__tests__/logic/collectDirtyFieldNames.test.ts",
   "src/__tests__/logic/generateId.test.ts",
   "src/__tests__/logic/getEventValue.test.ts",
