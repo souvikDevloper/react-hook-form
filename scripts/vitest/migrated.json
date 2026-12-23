@@ -42,6 +42,7 @@
   "src/__tests__/utils/isTraversable.test.ts",
   "src/__tests__/utils/isUndefined.test.ts",
   "src/__tests__/utils/live.test.ts",
+  "src/__tests__/utils/move.test.ts",
   "src/__tests__/utils/noop.test.ts",
   "src/__tests__/utils/objectHasFunction.test.ts",
   "src/__tests__/utils/set.test.ts",
