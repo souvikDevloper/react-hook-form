@@ -36,6 +36,7 @@
   "src/__tests__/utils/cloneObject.sparse.test.ts",
   "src/__tests__/utils/compact.test.ts",
   "src/__tests__/utils/convertToArrayPayload.test.ts",
+  "src/__tests__/utils/createSubject.test.ts",
   "src/__tests__/utils/extractFormValues.test.ts",
   "src/__tests__/utils/fillEmptyArray.test.ts",
   "src/__tests__/utils/flatten.test.ts",
