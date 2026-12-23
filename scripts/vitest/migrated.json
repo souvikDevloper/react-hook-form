@@ -44,6 +44,7 @@
   "src/__tests__/utils/isString.test.ts",
   "src/__tests__/utils/isTraversable.test.ts",
   "src/__tests__/utils/isUndefined.test.ts",
+  "src/__tests__/utils/json.test.ts",
   "src/__tests__/utils/live.test.ts",
   "src/__tests__/utils/move.test.ts",
   "src/__tests__/utils/noop.test.ts",

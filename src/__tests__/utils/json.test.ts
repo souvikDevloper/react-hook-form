@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vitest';
+
 import safeJSON, { safeJSONParse, safeJSONStringify } from '../../utils/json';
 
 describe('safeJSONStringify', () => {
