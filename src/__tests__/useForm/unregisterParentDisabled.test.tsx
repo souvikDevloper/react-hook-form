@@ -6,12 +6,13 @@ import {
   renderHook,
   screen,
 } from '@testing-library/react';
+import { describe, expect, it, vi } from 'vitest';
 
 import { useForm } from '../../useForm';
 
 describe('unregister a parent with disabled descendants', () => {
   it('submits retained descendants without stripping formerly disabled values', async () => {
-    const onSubmit = jest.fn();
+    const onSubmit = vi.fn();
     const App = () => {
       const [shown, setShown] = React.useState(true);
       const { register, unregister, handleSubmit } = useForm({
@@ -67,7 +68,7 @@ describe('unregister a parent with disabled descendants', () => {
           keepValue: true,
         });
       });
-      const submitted = jest.fn();
+      const submitted = vi.fn();
       await act(async () => result.current.handleSubmit(submitted)());
       expect(submitted.mock.calls[0][0]).toEqual(
         name === 'rows'
@@ -78,7 +79,7 @@ describe('unregister a parent with disabled descendants', () => {
   );
 
   it('stops validating descendants when a parent is unregistered with keepValue', async () => {
-    const validate = jest.fn(() => 'invalid');
+    const validate = vi.fn(() => 'invalid');
     const { result } = renderHook(() =>
       useForm({ defaultValues: { parent: { child: 'kept' } } }),
     );
