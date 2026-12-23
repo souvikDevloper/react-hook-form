@@ -1,6 +1,7 @@
 [
   "src/__tests__/isPlainObject.test.ts",
   "src/__tests__/logic/generateId.test.ts",
+  "src/__tests__/logic/getEventValue.test.ts",
   "src/__tests__/logic/getFieldValueAs.test.ts",
   "src/__tests__/logic/getFocusFieldName.test.ts",
   "src/__tests__/logic/getRuleValue.test.ts",
