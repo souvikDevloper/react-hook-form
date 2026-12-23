@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vitest';
+
 import collectDirtyFieldNames from '../../logic/collectDirtyFieldNames';
 import getDirtyFields from '../../logic/getDirtyFields';
 
