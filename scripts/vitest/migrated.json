@@ -8,6 +8,7 @@
   "src/__tests__/utils/isFileInput.test.ts",
   "src/__tests__/utils/isFileList.test.ts",
   "src/__tests__/utils/isHTMLElement.test.ts",
+  "src/__tests__/utils/isKey.test.ts",
   "src/__tests__/utils/isMultipleSelect.test.ts",
   "src/__tests__/utils/isRadioInput.test.ts",
   "src/__tests__/utils/isRegex.test.ts",
