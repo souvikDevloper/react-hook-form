@@ -24,5 +24,6 @@
   "src/__tests__/utils/isRegex.test.ts",
   "src/__tests__/utils/isUndefined.test.ts",
   "src/__tests__/utils/noop.test.ts",
-  "src/__tests__/utils/objectHasFunction.test.ts"
+  "src/__tests__/utils/objectHasFunction.test.ts",
+  "src/__tests__/utils/stringToPath.test.ts"
 ]
