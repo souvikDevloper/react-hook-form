@@ -15,6 +15,7 @@
   "src/__tests__/logic/getValidationModes.test.ts",
   "src/__tests__/logic/getValueAndMessage.test.ts",
   "src/__tests__/logic/hasPromiseValidation.test.ts",
+  "src/__tests__/logic/hasValidation.test.ts",
   "src/__tests__/logic/isNameInFieldArray.test.ts",
   "src/__tests__/logic/shouldRenderFormState.test.ts",
   "src/__tests__/logic/shouldSubscribeByName.test.ts",
