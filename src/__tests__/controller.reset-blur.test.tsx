@@ -1,5 +1,6 @@
 import React from 'react';
 import { act, fireEvent, render, screen } from '@testing-library/react';
+import { describe, expect, it, vi } from 'vitest';
 
 import { Controller } from '../controller';
 import type { UseFormReturn } from '../types';
@@ -8,7 +9,7 @@ import { useForm } from '../useForm';
 describe('Controller blur after reset', () => {
   it('validates a mounted field without requiring a value change or render', async () => {
     let form: UseFormReturn<{ name: string }>;
-    const validate = jest.fn((value: string) => !!value || 'Name required');
+    const validate = vi.fn((value: string) => !!value || 'Name required');
     const Field = React.memo(
       ({ control }: Pick<UseFormReturn<{ name: string }>, 'control'>) => (
         <Controller
