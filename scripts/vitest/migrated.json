@@ -18,6 +18,7 @@
   "src/__tests__/logic/hasPromiseValidation.test.ts",
   "src/__tests__/logic/hasValidation.test.ts",
   "src/__tests__/logic/isNameInFieldArray.test.ts",
+  "src/__tests__/logic/isWatched.test.ts",
   "src/__tests__/logic/shouldRenderFormState.test.ts",
   "src/__tests__/logic/shouldSubscribeByName.test.ts",
   "src/__tests__/logic/skipValidation.test.ts",
