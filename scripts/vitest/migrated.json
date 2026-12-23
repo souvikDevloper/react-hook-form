@@ -49,6 +49,7 @@
   "src/__tests__/utils/move.test.ts",
   "src/__tests__/utils/noop.test.ts",
   "src/__tests__/utils/objectHasFunction.test.ts",
+  "src/__tests__/utils/prepend.test.ts",
   "src/__tests__/utils/set.test.ts",
   "src/__tests__/utils/stringToPath.test.ts",
   "src/__tests__/utils/swap.test.ts",
