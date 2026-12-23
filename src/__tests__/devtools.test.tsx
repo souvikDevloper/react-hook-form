@@ -1,5 +1,6 @@
 import React from 'react';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { DevTool } from '../devtools';
 import { useForm } from '../useForm';
@@ -139,7 +140,7 @@ describe('DevTool', () => {
   });
 
   it('should throw a helpful error without control or provider', () => {
-    jest.spyOn(console, 'error').mockImplementation(() => {});
+    vi.spyOn(console, 'error').mockImplementation(() => {});
 
     expect(() => render(<DevTool />)).toThrow(
       'DevTool requires a `control` prop or to be rendered inside <FormProvider>.',
