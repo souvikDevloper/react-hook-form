@@ -9,6 +9,7 @@
   "src/__tests__/useFieldArray/swap.test.tsx",
   "src/__tests__/utils/compact.test.ts",
   "src/__tests__/utils/convertToArrayPayload.test.ts",
+  "src/__tests__/utils/fillEmptyArray.test.ts",
   "src/__tests__/utils/flatten.test.ts",
   "src/__tests__/utils/isBoolean.test.ts",
   "src/__tests__/utils/isCheckBoxInput.test.ts",
