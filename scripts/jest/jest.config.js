@@ -15,9 +15,8 @@ function escapeRegExp(str) {
 
 // Build testPathIgnorePatterns for migrated files
 const migratedIgnorePatterns = migratedJson.map((file) => {
-  // Escape special characters and match the whole path
-  const escaped = escapeRegExp(file);
-  return `^/${escaped}$`;
+  // Jest compares these with absolute paths
+  return `<rootDir>/${escapeRegExp(file)}$`;
 });
 
 const jestDefaultConfig = {

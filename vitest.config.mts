@@ -23,9 +23,9 @@ for (const migratedFile of migratedJson) {
     migratedFile.includes('.server.spec.')
   ) {
     serverIncludes.push(migratedFile);
-  } else {
-    webIncludes.push(migratedFile);
   }
+  // Jest runs the server tests in both environments
+  webIncludes.push(migratedFile);
 }
 
 // Helper function to build project configuration
