@@ -16,6 +16,7 @@
   "src/__tests__/utils/isMultipleSelect.test.ts",
   "src/__tests__/utils/isNullOrUndefined.test.ts",
   "src/__tests__/utils/isRadioInput.test.ts",
+  "src/__tests__/utils/isRadioOrCheckbox.test.ts",
   "src/__tests__/utils/isRegex.test.ts",
   "src/__tests__/utils/isUndefined.test.ts",
   "src/__tests__/utils/noop.test.ts",
