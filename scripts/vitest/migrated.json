@@ -19,6 +19,7 @@
   "src/__tests__/logic/isNameInFieldArray.test.ts",
   "src/__tests__/logic/shouldRenderFormState.test.ts",
   "src/__tests__/logic/shouldSubscribeByName.test.ts",
+  "src/__tests__/logic/skipValidation.test.ts",
   "src/__tests__/logic/unsetEmptyArray.test.ts",
   "src/__tests__/missingControl.test.tsx",
   "src/__tests__/nested-null.test.tsx",
