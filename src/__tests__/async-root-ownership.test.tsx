@@ -1,5 +1,6 @@
 import React from 'react';
 import { act, fireEvent, render, screen } from '@testing-library/react';
+import { describe, expect, it, vi } from 'vitest';
 
 import { createFormControl } from '../logic/createFormControl';
 import { useForm } from '../useForm';
@@ -45,7 +46,7 @@ describe('async form validation ownership after reset', () => {
 
   it('keeps reset errors cleared in a mounted form after async form validation', async () => {
     const validation = deferred<boolean>();
-    const rootValidate = jest.fn(() => validation.promise);
+    const rootValidate = vi.fn(() => validation.promise);
     function App() {
       const {
         register,
@@ -104,7 +105,7 @@ describe('async form validation ownership after reset', () => {
 
   it('still applies a new change started after reset', async () => {
     const validation = deferred<boolean>();
-    const rootValidate = jest
+    const rootValidate = vi
       .fn()
       .mockImplementationOnce(() => validation.promise)
       .mockResolvedValue(true);

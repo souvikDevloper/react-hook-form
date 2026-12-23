@@ -1,4 +1,5 @@
 [
+  "src/__tests__/async-root-ownership.test.tsx",
   "src/__tests__/controller.reset-blur.test.tsx",
   "src/__tests__/disabledRadioFocus.test.tsx",
   "src/__tests__/isPlainObject.test.ts",
