@@ -1,4 +1,5 @@
 import { renderHook } from '@testing-library/react';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { useController } from '../useController';
 import { useFieldArray } from '../useFieldArray';
@@ -7,11 +8,11 @@ import { useWatch } from '../useWatch';
 
 describe('missing control', () => {
   beforeEach(() => {
-    jest.spyOn(console, 'error').mockImplementation(() => {});
+    vi.spyOn(console, 'error').mockImplementation(() => {});
   });
 
   afterEach(() => {
-    jest.restoreAllMocks();
+    vi.restoreAllMocks();
   });
 
   it.each([
