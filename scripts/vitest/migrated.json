@@ -42,6 +42,7 @@
   "src/__tests__/utils/live.test.ts",
   "src/__tests__/utils/noop.test.ts",
   "src/__tests__/utils/objectHasFunction.test.ts",
+  "src/__tests__/utils/set.test.ts",
   "src/__tests__/utils/stringToPath.test.ts",
   "src/__tests__/utils/update.test.ts",
   "src/__tests__/utils/validationModeChecker.test.ts"
