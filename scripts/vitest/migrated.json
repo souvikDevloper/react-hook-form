@@ -4,6 +4,7 @@
   "src/__tests__/logic/collectDirtyFieldNames.test.ts",
   "src/__tests__/logic/generateId.test.ts",
   "src/__tests__/logic/getEventValue.test.ts",
+  "src/__tests__/logic/getFieldValue.test.ts",
   "src/__tests__/logic/getFieldValueAs.test.ts",
   "src/__tests__/logic/getFocusFieldName.test.ts",
   "src/__tests__/logic/getRadioValue.test.ts",
