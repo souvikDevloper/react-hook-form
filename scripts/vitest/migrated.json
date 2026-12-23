@@ -25,6 +25,7 @@
   "src/__tests__/useFieldArray/replace.test.tsx",
   "src/__tests__/useFieldArray/staleValidation.test.tsx",
   "src/__tests__/useFieldArray/swap.test.tsx",
+  "src/__tests__/useForm/unregisterParentDisabled.test.tsx",
   "src/__tests__/useWatch.nativeReset.test.tsx",
   "src/__tests__/utils/append.test.ts",
   "src/__tests__/utils/cloneObject.sparse.test.ts",
