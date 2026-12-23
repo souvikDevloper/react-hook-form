@@ -1,9 +1,11 @@
+import { describe, expect, it, vi } from 'vitest';
+
 import createSubject from '../../utils/createSubject';
 
 describe('createSubject', () => {
   it('subscribe to all the correct observer', () => {
     const subject = createSubject();
-    const next = jest.fn();
+    const next = vi.fn();
 
     subject.subscribe({
       next,
@@ -23,8 +25,8 @@ describe('createSubject', () => {
 
   it('unsubscribe observers', () => {
     const subject = createSubject();
-    const next1 = jest.fn();
-    const next2 = jest.fn();
+    const next1 = vi.fn();
+    const next2 = vi.fn();
 
     const subscription = subject.subscribe({
       next: next1,
@@ -48,7 +50,7 @@ describe('createSubject', () => {
 
   it('unsubscribe all observers', () => {
     const subject = createSubject();
-    const next = jest.fn();
+    const next = vi.fn();
 
     subject.subscribe({
       next,
@@ -73,7 +75,7 @@ describe('createSubject', () => {
   describe('during an active emission', () => {
     it('still deliver the current value to an observer unsubscribed by an earlier observer', () => {
       const subject = createSubject<number>();
-      const later = jest.fn();
+      const later = vi.fn();
       let laterSubscription = { unsubscribe: () => {} };
 
       subject.subscribe({ next: () => laterSubscription.unsubscribe() });
@@ -89,8 +91,8 @@ describe('createSubject', () => {
 
     it('let an observer unsubscribe itself', () => {
       const subject = createSubject<number>();
-      const self = jest.fn();
-      const after = jest.fn();
+      const self = vi.fn();
+      const after = vi.fn();
       const subscription = subject.subscribe({
         next: (value) => {
           self(value);
@@ -109,7 +111,7 @@ describe('createSubject', () => {
 
     it('skip an observer unsubscribed before a nested emission', () => {
       const subject = createSubject<number>();
-      const later = jest.fn();
+      const later = vi.fn();
       let laterSubscription = { unsubscribe: () => {} };
 
       subject.subscribe({
@@ -130,7 +132,7 @@ describe('createSubject', () => {
 
     it('deliver the current value to an observer subscribed during the emission', () => {
       const subject = createSubject<number>();
-      const added = jest.fn();
+      const added = vi.fn();
       let subscribed = false;
 
       subject.subscribe({
@@ -151,7 +153,7 @@ describe('createSubject', () => {
 
     it('still deliver the current value to everyone after unsubscribing all', () => {
       const subject = createSubject<number>();
-      const later = jest.fn();
+      const later = vi.fn();
 
       subject.subscribe({ next: () => subject.unsubscribe() });
       subject.subscribe({ next: later });
@@ -166,7 +168,7 @@ describe('createSubject', () => {
 
   it('deliver once to an observer object subscribed twice', () => {
     const subject = createSubject<number>();
-    const next = jest.fn();
+    const next = vi.fn();
     const observer = { next };
 
     const first = subject.subscribe(observer);
@@ -190,9 +192,9 @@ describe('createSubject', () => {
 
   it('keep other observers after many unsubscribes', () => {
     const subject = createSubject<number>();
-    const kept = jest.fn();
+    const kept = vi.fn();
     const subscriptions = Array.from({ length: 100 }, () =>
-      subject.subscribe({ next: jest.fn() }),
+      subject.subscribe({ next: vi.fn() }),
     );
 
     subject.subscribe({ next: kept });
