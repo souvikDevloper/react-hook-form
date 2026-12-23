@@ -6,6 +6,7 @@
   "src/__tests__/logic/getFieldValueAs.test.ts",
   "src/__tests__/logic/getFocusFieldName.test.ts",
   "src/__tests__/logic/getRuleValue.test.ts",
+  "src/__tests__/logic/getValidateError.test.ts",
   "src/__tests__/logic/getValueAndMessage.test.ts",
   "src/__tests__/logic/unsetEmptyArray.test.ts",
   "src/__tests__/missingControl.test.tsx",
