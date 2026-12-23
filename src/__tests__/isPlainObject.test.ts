@@ -1,3 +1,5 @@
+import { describe, expect, it, test } from 'vitest';
+
 import isPlainObject from '../utils/isPlainObject';
 import noop from '../utils/noop';
 
